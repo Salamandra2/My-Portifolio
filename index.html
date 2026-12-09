@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfólio | Breneslávio Valentino Emilio</title>
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="styles.css">
+  
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+  <header>
+    <div class="container header-content">
+      <a href="#home" class="logo">
+        <i data-lucide="code-2" style="color:#6C63FF;"></i> Breneslávio Emilio
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" data-i18n="nav_home">Início</a></li>
+        <li><a href="#about" data-i18n="nav_about">Sobre</a></li>
+        <li><a href="#skills" data-i18n="nav_skills">Habilidades</a></li>
+        <li><a href="#services" data-i18n="nav_services">Serviços</a></li>
+        <li><a href="#projects" data-i18n="nav_projects">Projetos</a></li>
+        <li><a href="#testimonials" data-i18n="nav_testimonials">Depoimentos</a></li>
+        <li><a href="#blog" data-i18n="nav_blog">Blog</a></li>
+        <li><a href="#contact" data-i18n="nav_contact">Contato</a></li>
+      </ul>
+      <div class="header-actions">
+        <select class="lang-select" id="langSelect" onchange="changeLanguage(this.value)">
+          <option value="pt">PT</option>
+          <option value="en">EN</option>
+          <option value="fr">FR</option>
+          <option value="zh">ZH (简体)</option>
+        </select>
+        <div class="badge-available">
+          <div class="pulse-dot"></div>
+          <span data-i18n="badge_available">Disponível para trabalho</span>
+        </div>
+        <a href="#contact" class="btn btn-gradient header-cta" data-i18n="btn_hire">Contato</a>
+        <button class="nav-toggle" id="navToggle" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="navLinks">
+          <i data-lucide="menu"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+  
+  <section class="hero" id="home">
+    <div class="container hero-grid">
+      <div class="hero-text-col">
+        <div class="tag-icon">&lt;/&gt;</div>
+        <h1 class="hero-title">Breneslávio Valentino Emilio</h1>
+        <div class="hero-subtitle gradient-text" data-i18n="hero_subtitle">Estudante de Ciência da Computação & Desenvolvedor</div>
+        <p class="hero-desc" data-i18n="hero_desc">
+          Atualmente no 3º ano de Ciência da Computação na Universidade Politecnica de Jiangxi, na China (Conclusão em 2028). Focado em arquitetura de software, soluções backend resilentes e desenvolvimento web moderno.
+        </p>
+        <div class="hero-ctas">
+          <a href="#contact" class="btn btn-gradient" style="padding: 14px 36px; border-radius:10px;" data-i18n="btn_hire">Falar Comigo</a>
+          <a href="#projects" class="btn btn-outline" data-i18n="btn_projects">Ver Projetos</a>
+        </div>
+        <div class="tech-stack-container">
+          <div class="tech-stack-title" data-i18n="tech_stack_title">Tecnologias Principais</div>
+          <div class="tech-stack-icons">
+            <div class="tech-item"><div class="tech-box">PY</div><span>Python</span></div>
+            <div class="tech-item"><div class="tech-box">TS</div><span>TypeScript</span></div>
+            <div class="tech-item"><div class="tech-box">AWS</div><span>AWS</span></div>
+            <div class="tech-item"><div class="tech-box">FastAPI</div><span>FastAPI</span></div>
+            <div class="tech-item"><div class="tech-box">Node.js</div><span>Node.js</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="hero-illustration">
+        <div class="illustration-card">
+          <div class="avatar-wrapper">
+            <div class="avatar-inner">BE</div>
+          </div>
+          <div class="code-box">
+            <span style="color:#6C63FF;">const</span> dev = {<br>
+              name: <span style="color:#A78BFA;">'Breneslávio Emilio'</span>,<br>
+              course: <span style="color:#34D399;">'Ciência da Computação'</span>,<br>
+              year: <span style="color:#34D399;">'3º Ano (2026)'</span>,<br>
+              graduation: <span style="color:#34D399;">'2028'</span><br>
+            };
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  
+  <section id="about">
+    <div class="container">
+      <div class="section-tag" data-i18n="tag_about">SOBRE MIM</div>
+      <h2 class="section-subtitle" data-i18n="title_about">Conheça Minha Trajetória</h2>
+      <div class="about-grid">
+        <div>
+          <h3 class="about-subtitle gradient-text" data-i18n="about_subtitle">Ciência da Computação & Engenharia de Software</h3>
+          <p class="about-desc" data-i18n="about_desc">
+            Cursando o 3º ano da graduação em Ciência da Computação (2024-2028). Alinho teoria sólida em algoritmos e sistemas distribuídos à prática no desenvolvimento de soluções de alta performance e automação de processos comerciais.
+          </p>
+          <div class="stats-grid">
+            <div class="stat-card">
+              <div class="stat-number">3º</div>
+              <div class="stat-label" data-i18n="stat_year">Ano da Licenciatura</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-number">5+</div>
+              <div class="stat-label" data-i18n="stat_projects">Projetos Criados</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-number">2028</div>
+              <div class="stat-label" data-i18n="stat_grad">Ano de Conclusão</div>
+            </div>
+          </div>
+          <!-- Para reativar: adicione o PDF em assets/ e descomente a linha abaixo.
+          <a href="assets/Breneslavio-Emilio-CV.pdf" class="btn btn-outline" style="padding: 12px 32px;" download data-i18n="btn_cv"><i data-lucide="download"></i> Baixar CV</a>
+          -->
+        </div>
+        <div class="about-image-card">
+          <div style="font-family:'Fira Code'; color:#6C63FF; margin-bottom:10px;">// Clean Code & Algoritmos</div>
+          <p style="color:var(--text-secondary); font-size:14px;" data-i18n="about_card_text">Foco na resolução de problemas complexos através de arquitetura de código limpo, otimização de dados e APIs de alta escala.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+  
+  <section id="skills">
+    <div class="container">
+      <div class="section-tag" data-i18n="tag_skills">HABILIDADES</div>
+      <h2 class="section-subtitle" data-i18n="title_skills">Especialidades Técnicas</h2>
+      <div class="skills-tabs">
+        <button class="tab-btn active" onclick="filterSkills('web', this)" data-i18n="tab_web">Desenvolvedor Web</button>
+        <button class="tab-btn" onclick="filterSkills('prog', this)" data-i18n="tab_prog">Linguagens de Programação</button>
+        <button class="tab-btn" onclick="filterSkills('tools', this)" data-i18n="tab_tools">Ferramentas & Gestão</button>
+      </div>
+      
+      <div class="skills-grid" id="skillsContainer">
+      </div>
+    </div>
+  </section>
+  
+  <section id="services">
+    <div class="container">
+      <div class="section-tag" data-i18n="tag_services">SERVIÇOS</div>
+      <h2 class="section-subtitle" data-i18n="title_services">O Que Eu Faço</h2>
+      <div class="services-grid">
+        <div class="service-card">
+          <i data-lucide="layout" class="service-icon"></i>
+          <h3 class="service-title" data-i18n="service1_title">Desenvolvimento Web Moderno</h3>
+          <p class="service-desc" data-i18n="service1_desc">Aplicações frontend responsivas, acessíveis e otimizadas com HTML, CSS, JavaScript e TypeScript.</p>
+          <a href="#contact" class="service-link" data-i18n="link_learn">Saber Mais <i data-lucide="arrow-right"></i></a>
+        </div>
+        <div class="service-card">
+          <i data-lucide="server" class="service-icon"></i>
+          <h3 class="service-title" data-i18n="service2_title">Desenvolvimento Backend & APIs</h3>
+          <p class="service-desc" data-i18n="service2_desc">Criação de microsserviços e APIs de alta performance com Python (FastAPI) e Node.js integrados à AWS.</p>
+          <a href="#contact" class="service-link" data-i18n="link_learn">Saber Mais <i data-lucide="arrow-right"></i></a>
+        </div>
+        <div class="service-card">
+          <i data-lucide="cpu" class="service-icon"></i>
+          <h3 class="service-title" data-i18n="service3_title">Sistemas & Otimização</h3>
+          <p class="service-desc" data-i18n="service3_desc">Modelagem de sistemas, algoritmos eficientes em C++ e automação de fluxos comerciais complexos.</p>
+          <a href="#contact" class="service-link" data-i18n="link_learn">Saber Mais <i data-lucide="arrow-right"></i></a>
+        </div>
+      </div>
+    </div>
+  </section>
+  
+  <section id="projects">
+    <div class="container">
+      <div class="section-tag" data-i18n="tag_portfolio">PORTFÓLIO</div>
+      <h2 class="section-subtitle" data-i18n="title_projects">Projetos Recentes</h2>
+      <div class="projects-filter">
+        <button class="filter-btn active" data-filter="all" data-i18n="filter_all">Todos</button>
+        <button class="filter-btn" data-filter="web" data-i18n="filter_web">Web</button>
+        <button class="filter-btn" data-filter="backend" data-i18n="filter_backend">Backend</button>
+        <button class="filter-btn" data-filter="systems" data-i18n="filter_systems">Sistemas</button>
+      </div>
+      <div class="projects-grid">
+        <div class="project-card" data-category="web backend">
+          <div class="project-thumb thumb-blue">
+            <div class="thumb-inner">
+              <i data-lucide="package" class="thumb-icon"></i>
+              <span class="thumb-label" data-i18n="project1_thumb">Logística & Gestão</span>
+            </div>
+            <div class="project-overlay">
+              <button onclick="openProjectModal(1)" class="btn btn-gradient" data-i18n="btn_view_project">Ver Detalhes</button>
+            </div>
+          </div>
+          <div class="project-info">
+            <h3 class="project-title" data-i18n="project1_title">Sistema de Gestão Comercial e CBM</h3>
+            <p class="project-cat" data-i18n="project1_cat">Backend & Web</p>
+          </div>
+        </div>
+        <div class="project-card" data-category="backend">
+          <div class="project-thumb thumb-purple">
+            <div class="thumb-inner">
+              <i data-lucide="cloud" class="thumb-icon"></i>
+              <span class="thumb-label" data-i18n="project2_thumb">FastAPI & AWS</span>
+            </div>
+            <div class="project-overlay">
+              <button onclick="openProjectModal(2)" class="btn btn-gradient" data-i18n="btn_view_project">Ver Detalhes</button>
+            </div>
+          </div>
+          <div class="project-info">
+            <h3 class="project-title" data-i18n="project2_title">API REST Microsserviços AWS</h3>
+            <p class="project-cat" data-i18n="project2_cat">Cloud & Backend</p>
+          </div>
+        </div>
+        <div class="project-card" data-category="systems">
+          <div class="project-thumb thumb-green">
+            <div class="thumb-inner">
+              <i data-lucide="cpu" class="thumb-icon"></i>
+              <span class="thumb-label" data-i18n="project3_thumb">C++ Estruturas</span>
+            </div>
+            <div class="project-overlay">
+              <button onclick="openProjectModal(3)" class="btn btn-gradient" data-i18n="btn_view_project">Ver Detalhes</button>
+            </div>
+          </div>
+          <div class="project-info">
+            <h3 class="project-title" data-i18n="project3_title">Motor de Algoritmos C++</h3>
+            <p class="project-cat" data-i18n="project3_cat">Sistemas & Computação</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="modal-backdrop" id="projectModal">
+    <div class="modal-content">
+      <button class="modal-close" type="button" aria-label="Fechar" onclick="closeProjectModal()"><i data-lucide="x"></i></button>
+      <div class="modal-img-placeholder" id="modalImgPlaceholder" aria-hidden="true">
+        <i data-lucide="image"></i>
+      </div>
+      <h3 id="modalTitle" style="font-size: 24px; font-weight: 700; margin-bottom: 8px;">Título do Projeto</h3>
+      <div class="modal-tags" id="modalTags"></div>
+      
+      <div class="modal-section-title" data-i18n="modal_problem_title">Problema Resolver / O que é:</div>
+      <p class="modal-text" id="modalProblem"></p>
+      
+      <div class="modal-section-title" data-i18n="modal_solution_title">Solução Técnica:</div>
+      <p class="modal-text" id="modalSolution"></p>
+    </div>
+  </div>
+  
+  <section id="testimonials">
+    <div class="container">
+      <div class="section-tag" data-i18n="tag_testimonials">DEPOIMENTOS</div>
+      <h2 class="section-subtitle" data-i18n="title_testimonials">Recomendações</h2>
+      <div class="testimonials-grid">
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p class="testimonial-quote" data-i18n="quote1">"Comprometido com código limpo, rigor técnico e excelência no desenvolvimento de arquiteturas modernas."</p>
+          <div class="client-info">
+            <div class="client-avatar">CC</div>
+            <div>
+              <div style="font-weight:600;" data-i18n="client1_title">Acadêmico / Colaborador</div>
+              <div style="font-size:12px; color:var(--text-secondary);" data-i18n="client1_sub">Ciência da Computação</div>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p class="testimonial-quote" data-i18n="quote2">"Excelente visão de resolução de problemas, capacidade analítica e agilidade na entrega de soluções backend."</p>
+          <div class="client-info">
+            <div class="client-avatar">PC</div>
+            <div>
+              <div style="font-weight:600;" data-i18n="client2_title">Parceiro Comercial</div>
+              <div style="font-size:12px; color:var(--text-secondary);" data-i18n="client2_sub">Projetos de Software</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  
+  <section id="blog">
+    <div class="container">
+      <div class="section-tag" data-i18n="tag_blog">BLOG</div>
+      <h2 class="section-subtitle" data-i18n="title_blog">Últimos Artigos</h2>
+      <div class="blog-grid">
+        <div class="blog-card">
+          <div class="blog-date">2026</div>
+          <h3 class="blog-title" data-i18n="blog1_title">Construindo APIs Rápidas com FastAPI e Python em Nuvem</h3>
+          <span class="service-link soon" data-i18n="link_soon">Em breve</span>
+        </div>
+        <div class="blog-card">
+          <div class="blog-date">2026</div>
+          <h3 class="blog-title" data-i18n="blog2_title">Estruturas de Dados Avançadas e Otimização em C++</h3>
+          <span class="service-link soon" data-i18n="link_soon">Em breve</span>
+        </div>
+        <div class="blog-card">
+          <div class="blog-date">2026</div>
+          <h3 class="blog-title" data-i18n="blog3_title">Aplicações Serverless na AWS com TypeScript e Node.js</h3>
+          <span class="service-link soon" data-i18n="link_soon">Em breve</span>
+        </div>
+      </div>
+    </div>
+  </section>
+  
+  <section id="contact">
+    <div class="container">
+      <div class="section-tag" data-i18n="tag_contact">CONTATO</div>
+      <h2 class="section-subtitle" data-i18n="title_contact">Entre em Contato</h2>
+      <div class="contact-grid">
+        <form class="contact-form" id="contactForm" novalidate>
+          <input type="text" name="name" class="form-input" placeholder="Seu Nome" data-i18n-placeholder="form_name" required>
+          <input type="email" name="email" class="form-input" placeholder="Seu E-mail" data-i18n-placeholder="form_email" required>
+          <input type="text" name="subject" class="form-input" placeholder="Assunto" data-i18n-placeholder="form_subject">
+          <textarea name="message" class="form-input" rows="5" placeholder="Sua mensagem..." data-i18n-placeholder="form_message" required></textarea>
+          <button type="submit" class="btn btn-gradient" style="width: 100%; padding: 16px; border-radius: 10px;" data-i18n="btn_send">Enviar Mensagem</button>
+          <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+        </form>
+        <div>
+          <h3 style="font-size:24px; font-weight:600; margin-bottom:12px;" data-i18n="contact_title">Vamos Trabalhar Juntos</h3>
+          <p style="color:var(--text-secondary); margin-bottom:24px;" data-i18n="contact_desc">Em busca de oportunidades para projetos inovadores, engenharia de software e parcerias técnicas.</p>
+          <div class="contact-info-list">
+            <div class="contact-info-item"><i data-lucide="mail"></i> <a id="contactEmailLink" href="mailto:breneslavio1@gmail.com">breneslavio1@gmail.com</a></div>
+            <div class="contact-info-item"><i data-lucide="phone"></i> <a href="tel:+8617779074931">+86 177 7907 4931</a></div>
+            <div class="contact-info-item"><i data-lucide="graduation-cap"></i> <span data-i18n="contact_degree">Ciência da Computação (2024 - 2028)</span></div>
+          </div>
+          <div class="social-icons-row">
+            <a href="https://github.com/Salamandra2" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="GitHub"><i data-lucide="github"></i></a>
+            <a href="https://www.linkedin.com/in/brenesl%C3%A1vio-em%C3%ADlio-83a831264/" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="LinkedIn"><i data-lucide="linkedin"></i></a>
+            <a id="contactEmailIcon" href="mailto:breneslavio1@gmail.com" class="social-icon-btn" aria-label="E-mail"><i data-lucide="mail"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  
+  <footer>
+    <div class="container">
+      <p>© 2026 Breneslávio Valentino Emilio. <span data-i18n="footer_rights">Todos os direitos reservados.</span></p>
+    </div>
+  </footer>
+  
+  <script src="script.js"></script>
+</body>
+</html>
