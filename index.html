@@ -14,22 +14,54 @@
   <script src="https://unpkg.com/lucide@latest"></script>
 </head>
 <body>
+  <!-- Loading skeleton -->
+  <div class="page-loader" id="pageLoader" aria-hidden="true">
+    <div class="loader-inner container">
+      <div class="loader-header">
+        <div class="skel skel-logo"></div>
+        <div class="skel skel-nav"></div>
+        <div class="skel skel-btn"></div>
+      </div>
+      <div class="loader-hero">
+        <div class="loader-hero-left">
+          <div class="skel skel-tag"></div>
+          <div class="skel skel-title"></div>
+          <div class="skel skel-title short"></div>
+          <div class="skel skel-sub"></div>
+          <div class="skel skel-line"></div>
+          <div class="skel skel-line"></div>
+          <div class="skel skel-line short"></div>
+          <div class="loader-cta-row">
+            <div class="skel skel-cta"></div>
+            <div class="skel skel-cta outline"></div>
+          </div>
+        </div>
+        <div class="loader-hero-right">
+          <div class="skel skel-card"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
   <header>
     <div class="container header-content">
       <a href="#home" class="logo">
         <i data-lucide="code-2" style="color:#6C63FF;"></i> Breneslávio Emilio
       </a>
       <ul class="nav-links" id="navLinks">
-        <li><a href="#home" data-i18n="nav_home">Início</a></li>
-        <li><a href="#about" data-i18n="nav_about">Sobre</a></li>
-        <li><a href="#skills" data-i18n="nav_skills">Habilidades</a></li>
-        <li><a href="#services" data-i18n="nav_services">Serviços</a></li>
-        <li><a href="#projects" data-i18n="nav_projects">Projetos</a></li>
-        <li><a href="#testimonials" data-i18n="nav_testimonials">Depoimentos</a></li>
-        <li><a href="#blog" data-i18n="nav_blog">Blog</a></li>
-        <li><a href="#contact" data-i18n="nav_contact">Contato</a></li>
+        <li><a href="#home" class="nav-link" data-i18n="nav_home">Início</a></li>
+        <li><a href="#about" class="nav-link" data-i18n="nav_about">Sobre</a></li>
+        <li><a href="#skills" class="nav-link" data-i18n="nav_skills">Habilidades</a></li>
+        <li><a href="#services" class="nav-link" data-i18n="nav_services">Serviços</a></li>
+        <li><a href="#projects" class="nav-link" data-i18n="nav_projects">Projetos</a></li>
+        <li><a href="#contact" class="nav-link" data-i18n="nav_contact">Contato</a></li>
+        <span class="nav-worm" id="navWorm" aria-hidden="true"></span>
       </ul>
       <div class="header-actions">
+        <button class="theme-toggle" id="themeToggle" type="button" aria-label="Alternar tema" title="Alternar tema">
+          <i data-lucide="sun" class="icon-sun"></i>
+          <i data-lucide="moon" class="icon-moon"></i>
+        </button>
         <select class="lang-select" id="langSelect" onchange="changeLanguage(this.value)">
           <option value="pt">PT</option>
           <option value="en">EN</option>
@@ -52,7 +84,7 @@
     <div class="container hero-grid">
       <div class="hero-text-col">
         <div class="tag-icon">&lt;/&gt;</div>
-        <h1 class="hero-title">Breneslávio Valentino Emilio</h1>
+        <h1 class="hero-title"><span id="heroName">Breneslávio Valentino Emilio</span></h1>
         <div class="hero-subtitle gradient-text" data-i18n="hero_subtitle">Estudante de Ciência da Computação & Desenvolvedor</div>
         <p class="hero-desc" data-i18n="hero_desc">
           Atualmente no 3º ano de Ciência da Computação na Universidade Politecnica de Jiangxi, na China (Conclusão em 2028). Focado em arquitetura de software, soluções backend resilentes e desenvolvimento web moderno.
@@ -61,7 +93,7 @@
           <a href="#contact" class="btn btn-gradient" style="padding: 14px 36px; border-radius:10px;" data-i18n="btn_hire">Falar Comigo</a>
           <a href="#projects" class="btn btn-outline" data-i18n="btn_projects">Ver Projetos</a>
         </div>
-        <div class="tech-stack-container">
+        <div class="tech-stack-container reveal">
           <div class="tech-stack-title" data-i18n="tech_stack_title">Tecnologias Principais</div>
           <div class="tech-stack-icons">
             <div class="tech-item"><div class="tech-box">PY</div><span>Python</span></div>
@@ -244,61 +276,6 @@
       <p class="modal-text" id="modalSolution"></p>
     </div>
   </div>
-  
-  <section id="testimonials">
-    <div class="container">
-      <div class="section-tag" data-i18n="tag_testimonials">DEPOIMENTOS</div>
-      <h2 class="section-subtitle" data-i18n="title_testimonials">Recomendações</h2>
-      <div class="testimonials-grid">
-        <div class="testimonial-card">
-          <div class="stars">★★★★★</div>
-          <p class="testimonial-quote" data-i18n="quote1">"Comprometido com código limpo, rigor técnico e excelência no desenvolvimento de arquiteturas modernas."</p>
-          <div class="client-info">
-            <div class="client-avatar">CC</div>
-            <div>
-              <div style="font-weight:600;" data-i18n="client1_title">Acadêmico / Colaborador</div>
-              <div style="font-size:12px; color:var(--text-secondary);" data-i18n="client1_sub">Ciência da Computação</div>
-            </div>
-          </div>
-        </div>
-        <div class="testimonial-card">
-          <div class="stars">★★★★★</div>
-          <p class="testimonial-quote" data-i18n="quote2">"Excelente visão de resolução de problemas, capacidade analítica e agilidade na entrega de soluções backend."</p>
-          <div class="client-info">
-            <div class="client-avatar">PC</div>
-            <div>
-              <div style="font-weight:600;" data-i18n="client2_title">Parceiro Comercial</div>
-              <div style="font-size:12px; color:var(--text-secondary);" data-i18n="client2_sub">Projetos de Software</div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-  
-  <section id="blog">
-    <div class="container">
-      <div class="section-tag" data-i18n="tag_blog">BLOG</div>
-      <h2 class="section-subtitle" data-i18n="title_blog">Últimos Artigos</h2>
-      <div class="blog-grid">
-        <div class="blog-card">
-          <div class="blog-date">2026</div>
-          <h3 class="blog-title" data-i18n="blog1_title">Construindo APIs Rápidas com FastAPI e Python em Nuvem</h3>
-          <span class="service-link soon" data-i18n="link_soon">Em breve</span>
-        </div>
-        <div class="blog-card">
-          <div class="blog-date">2026</div>
-          <h3 class="blog-title" data-i18n="blog2_title">Estruturas de Dados Avançadas e Otimização em C++</h3>
-          <span class="service-link soon" data-i18n="link_soon">Em breve</span>
-        </div>
-        <div class="blog-card">
-          <div class="blog-date">2026</div>
-          <h3 class="blog-title" data-i18n="blog3_title">Aplicações Serverless na AWS com TypeScript e Node.js</h3>
-          <span class="service-link soon" data-i18n="link_soon">Em breve</span>
-        </div>
-      </div>
-    </div>
-  </section>
   
   <section id="contact">
     <div class="container">

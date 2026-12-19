@@ -9,14 +9,16 @@ O projeto apresenta:
 - Habilidades técnicas com abas (Web, Linguagens, Ferramentas)
 - Serviços
 - Projetos com detalhes em modal
-- Depoimentos
-- Blog (em breve)
 - Formulário de contato e links sociais
 
 ## ✨ Recursos
 
 - **Multilíngue:** Português, English, Français, 中文 (简体)
-- **Responsivo:** layout adaptado para mobile e desktop
+- **Responsivo:** layout adaptado para mobile, tablet e desktop
+- **Skeleton loader:** placeholder com shimmer durante o carregamento
+- **Animações premium:** scramble no headline, fade-up no scroll, microinterações e gradientes animados
+- **Navegação:** indicador "worm" que acompanha a seção ativa
+- **Tema claro/escuro:** alternância com efeito ripple (preto e branco)
 - **Formulário de contato:** abre o cliente de e-mail por padrão; opcionalmente pode enviar via [Formspree](https://formspree.io)
 - **Sem build:** HTML, CSS e JavaScript puros
 

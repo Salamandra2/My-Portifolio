@@ -2,7 +2,7 @@
 const translations = {
   en: {
     nav_home: "Home", nav_about: "About", nav_skills: "Skills", nav_services: "Services",
-    nav_projects: "Projects", nav_testimonials: "Testimonials", nav_blog: "Blog", nav_contact: "Contact",
+    nav_projects: "Projects", nav_contact: "Contact",
     badge_available: "Available for work", btn_hire: "Contact Me",
     hero_subtitle: "Computer Science Student & Developer",
     hero_desc: "Currently in my 3rd year of Computer Science (Graduation in 2028). Focused on software architecture, resilient backend solutions, and modern web development.",
@@ -21,16 +21,7 @@ const translations = {
     link_learn: "Learn More", tag_portfolio: "PORTFOLIO", title_projects: "Recent Projects",
     filter_all: "All", btn_view_project: "View Details",
     modal_problem_title: "Problem / What it is:", modal_solution_title: "Technical Solution:",
-    tag_testimonials: "TESTIMONIALS", title_testimonials: "Recommendations",
-    quote1: "Committed to clean code, technical rigor, and excellence in developing modern architectures.",
-    client1_title: "Academic Colleague",
-    quote2: "Great problem-solving vision, analytical mindset, and fast delivery of backend systems.",
-    client2_title: "Business Partner",
-    tag_blog: "BLOG", title_blog: "Latest Articles",
-    blog1_title: "Building Fast Cloud APIs with FastAPI and Python",
-    blog2_title: "Advanced Data Structures & Performance in C++",
-    blog3_title: "Serverless AWS Applications with TypeScript and Node.js",
-    link_read: "Read More", link_soon: "Coming soon", tag_contact: "CONTACT", title_contact: "Get In Touch",
+    tag_contact: "CONTACT", title_contact: "Get In Touch",
     btn_send: "Send Message", contact_title: "Let's Work Together",
     contact_desc: "Open for opportunities in innovative projects, software engineering, and technical partnerships.",
     filter_web: "Web", filter_backend: "Backend", filter_systems: "Systems",
@@ -43,7 +34,6 @@ const translations = {
     project3_title: "C++ Algorithm Engine",
     project3_cat: "Systems & Computing",
     project3_thumb: "C++ Structures",
-    modal_img_placeholder: "[Photo / Project Preview]",
     p1_title: "Commercial Management System",
     p1_problem: "Complex manual management of inventory, pricing, and transport for large-scale commercial volumes.",
     p1_solution: "Development of an automation platform that performs exact CBM (Cubic Meter) calculations, pricing with included fees, and centralized goods control.",
@@ -55,12 +45,11 @@ const translations = {
     p3_solution: "C++ implementation focused on optimized memory allocation, efficient pointer usage, and advanced dynamic data structures.",
     form_name: "Your Name", form_email: "Your Email", form_subject: "Subject", form_message: "Your message...",
     contact_degree: "Computer Science (2024 - 2028)",
-    client1_sub: "Computer Science", client2_sub: "Software Projects",
     footer_rights: "All rights reserved."
   },
   pt: {
     nav_home: "Início", nav_about: "Sobre", nav_skills: "Habilidades", nav_services: "Serviços",
-    nav_projects: "Projetos", nav_testimonials: "Depoimentos", nav_blog: "Blog", nav_contact: "Contato",
+    nav_projects: "Projetos", nav_contact: "Contato",
     badge_available: "Disponível para trabalho", btn_hire: "Contato",
     hero_subtitle: "Estudante de Ciência da Computação & Desenvolvedor",
     hero_desc: "Atualmente no 3º ano de Ciência da Computação (Conclusão em 2028). Focado em arquitetura de software, soluções backend resilentes e desenvolvimento web moderno.",
@@ -79,16 +68,7 @@ const translations = {
     link_learn: "Saber Mais", tag_portfolio: "PORTFÓLIO", title_projects: "Projetos Recentes",
     filter_all: "Todos", btn_view_project: "Ver Detalhes",
     modal_problem_title: "Problema / O que é:", modal_solution_title: "Solução Técnica:",
-    tag_testimonials: "DEPOIMENTOS", title_testimonials: "Recomendações",
-    quote1: "Comprometido com código limpo, rigor técnico e excelência no desenvolvimento de arquiteturas modernas.",
-    client1_title: "Acadêmico / Colaborador",
-    quote2: "Excelente visão de resolução de problemas, capacidade analítica e agilidade na entrega de soluções backend.",
-    client2_title: "Parceiro Comercial",
-    tag_blog: "BLOG", title_blog: "Últimos Artigos",
-    blog1_title: "Construindo APIs Rápidas com FastAPI e Python em Nuvem",
-    blog2_title: "Estruturas de Dados Avançadas e Otimização em C++",
-    blog3_title: "Aplicações Serverless na AWS com TypeScript e Node.js",
-    link_read: "Ler Mais", link_soon: "Em breve", tag_contact: "CONTATO", title_contact: "Entre em Contato",
+    tag_contact: "CONTATO", title_contact: "Entre em Contato",
     btn_send: "Enviar Mensagem", contact_title: "Vamos Trabalhar Juntos",
     contact_desc: "Em busca de oportunidades para projetos inovadores, engenharia de software e parcerias técnicas.",
     filter_web: "Web", filter_backend: "Backend", filter_systems: "Sistemas",
@@ -101,7 +81,6 @@ const translations = {
     project3_title: "Motor de Algoritmos C++",
     project3_cat: "Sistemas & Computação",
     project3_thumb: "C++ Estruturas",
-    modal_img_placeholder: "[Foto / Visualização do Projeto]",
     p1_title: "Sistema de Gestão Comercial",
     p1_problem: "Gerenciamento manual complexo de estoques, precificação e transporte de volumes comerciais de grande escala.",
     p1_solution: "Desenvolvimento de uma plataforma de automação que realiza o cálculo exato de CBM (Volume Métrico), precificação com taxas inclusas e controle centralizado de mercadorias.",
@@ -113,12 +92,11 @@ const translations = {
     p3_solution: "Implementação em C++ focada na alocação otimizada de memória, uso eficiente de ponteiros e estruturas de dados dinâmicas avançadas.",
     form_name: "Seu Nome", form_email: "Seu E-mail", form_subject: "Assunto", form_message: "Sua mensagem...",
     contact_degree: "Ciência da Computação (2024 - 2028)",
-    client1_sub: "Ciência da Computação", client2_sub: "Projetos de Software",
     footer_rights: "Todos os direitos reservados."
   },
   fr: {
     nav_home: "Accueil", nav_about: "À propos", nav_skills: "Compétences", nav_services: "Services",
-    nav_projects: "Projets", nav_testimonials: "Témoignages", nav_blog: "Blog", nav_contact: "Contact",
+    nav_projects: "Projets", nav_contact: "Contact",
     badge_available: "Disponible pour travailler", btn_hire: "Me Contacter",
     hero_subtitle: "Étudiant en Informatique & Développeur",
     hero_desc: "Actuellement en 3ème année d'Informatique (Diplôme en 2028). Centré sur l'architecture logicielle, les solutions backend et le développement web.",
@@ -137,16 +115,7 @@ const translations = {
     link_learn: "En savoir plus", tag_portfolio: "PORTFOLIO", title_projects: "Projets Récents",
     filter_all: "Tous", btn_view_project: "Voir Détails",
     modal_problem_title: "Problème / Description:", modal_solution_title: "Solution Technique:",
-    tag_testimonials: "TÉMOIGNAGES", title_testimonials: "Recommandations",
-    quote1: "Engagé dans un code propre, une rigueur technique et l'excellence du développement d'architectures modernes.",
-    client1_title: "Collègue Académique",
-    quote2: "Excellente vision de la résolution de problèmes et rapidité de livraison sur le backend.",
-    client2_title: "Partenaire Commercial",
-    tag_blog: "BLOG", title_blog: "Derniers Articles",
-    blog1_title: "Créer des API Cloud Rapides avec FastAPI et Python",
-    blog2_title: "Structures de Données Avancées e Optimisation en C++",
-    blog3_title: "Applications Serverless AWS avec TypeScript et Node.js",
-    link_read: "Lire la suite", link_soon: "Bientôt disponible", tag_contact: "CONTACT", title_contact: "Contactez-moi",
+    tag_contact: "CONTACT", title_contact: "Contactez-moi",
     btn_send: "Envoyer le message", contact_title: "Travaillons Ensemble",
     contact_desc: "Ouvert aux opportunités pour des projets innovants e l'ingénierie logicielle.",
     filter_web: "Web", filter_backend: "Backend", filter_systems: "Systèmes",
@@ -159,7 +128,6 @@ const translations = {
     project3_title: "Moteur d'Algorithmes C++",
     project3_cat: "Systèmes & Calcul",
     project3_thumb: "Structures C++",
-    modal_img_placeholder: "[Photo / Aperçu du Projet]",
     p1_title: "Système de Gestion Commerciale",
     p1_problem: "Gestion manuelle complexe des stocks, de la tarification et du transport de volumes commerciaux à grande échelle.",
     p1_solution: "Développement d'une plateforme d'automatisation qui calcule avec précision le CBM (volume métrique), la tarification avec taxes incluses et le contrôle centralisé des marchandises.",
@@ -171,12 +139,11 @@ const translations = {
     p3_solution: "Implémentation en C++ axée sur l'allocation mémoire optimisée, l'utilisation efficace des pointeurs et des structures de données dynamiques avancées.",
     form_name: "Votre Nom", form_email: "Votre E-mail", form_subject: "Sujet", form_message: "Votre message...",
     contact_degree: "Informatique (2024 - 2028)",
-    client1_sub: "Informatique", client2_sub: "Projets Logiciels",
     footer_rights: "Tous droits réservés."
   },
   zh: {
     nav_home: "首页", nav_about: "关于", nav_skills: "技能", nav_services: "服务",
-    nav_projects: "项目", nav_testimonials: "评价", nav_blog: "博客", nav_contact: "联系",
+    nav_projects: "项目", nav_contact: "联系",
     badge_available: "可承接项目 / 随时入职", btn_hire: "联系我",
     hero_subtitle: "计算机科学专业学生 & 软件开发者",
     hero_desc: "目前就读于计算机科学专业大三（2028年毕业）。专注于软件架构、高效后端解决方案和现代Web开发。",
@@ -195,16 +162,7 @@ const translations = {
     link_learn: "了解更多", tag_portfolio: "项目集", title_projects: "近期项目",
     filter_all: "全部", btn_view_project: "查看详情",
     modal_problem_title: "项目背景 / 解决的问题:", modal_solution_title: "技术解决方案:",
-    tag_testimonials: "推荐评价", title_testimonials: "合作伙伴评价",
-    quote1: "恪守高质量代码规范，拥有严谨的技术态度和优秀的架构设计能力。",
-    client1_title: "学术合作者",
-    quote2: "具备出色的问题解决能力、分析思维以及高效的后端系统交付能力。",
-    client2_title: "商业合作伙伴",
-    tag_blog: "博客文章", title_blog: "最新技术文章",
-    blog1_title: "使用 FastAPI 与 Python 在云端构建极速 API",
-    blog2_title: "C++ 高级数据结构与性能优化",
-    blog3_title: "基于 TypeScript 和 Node.js 的 AWS Serverless 无服务器应用",
-    link_read: "阅读全文", link_soon: "即将推出", tag_contact: "联系方式", title_contact: "保持联系",
+    tag_contact: "联系方式", title_contact: "保持联系",
     btn_send: "发送消息", contact_title: "合作共赢",
     contact_desc: "寻求创新项目、软件工程与技术合作的机会。",
     filter_web: "Web", filter_backend: "后端", filter_systems: "系统",
@@ -217,7 +175,6 @@ const translations = {
     project3_title: "C++ 算法引擎",
     project3_cat: "系统与计算",
     project3_thumb: "C++ 数据结构",
-    modal_img_placeholder: "[照片 / 项目预览]",
     p1_title: "商业管理系统",
     p1_problem: "大规模商业场景下库存、定价与物流运输的人工管理复杂繁琐。",
     p1_solution: "开发自动化平台，实现 CBM（体积）精确计算、含税定价以及商品集中管控。",
@@ -229,7 +186,6 @@ const translations = {
     p3_solution: "以优化内存分配、高效指针使用和高级动态数据结构为核心的 C++ 实现。",
     form_name: "您的姓名", form_email: "您的邮箱", form_subject: "主题", form_message: "您的留言...",
     contact_degree: "计算机科学 (2024 - 2028)",
-    client1_sub: "计算机科学", client2_sub: "软件项目",
     footer_rights: "保留所有权利。"
   }
 };
@@ -474,7 +430,7 @@ function initMobileMenu() {
     link.addEventListener('click', () => setOpen(false));
   });
   window.addEventListener('resize', () => {
-    if (window.innerWidth > 768) setOpen(false);
+    if (window.innerWidth > 1200) setOpen(false);
   });
 }
 
@@ -559,6 +515,158 @@ function initProjectModalUX() {
   });
 }
 
+// --- 8. LOADER / SKELETON ---
+function initLoader() {
+  const loader = document.getElementById('pageLoader');
+  if (!loader) return;
+
+  const hide = () => {
+    document.body.classList.remove('loading');
+    loader.classList.add('hidden');
+    window.setTimeout(() => loader.remove(), 600);
+  };
+
+  document.body.classList.add('loading');
+  window.addEventListener('load', () => window.setTimeout(hide, 450));
+  window.setTimeout(hide, 1800); // fallback se o load demorar
+}
+
+// --- 9. THEME (preto/branco) + ripple ---
+function initTheme() {
+  const toggle = document.getElementById('themeToggle');
+  const root = document.documentElement;
+  let saved = 'dark';
+  try { saved = localStorage.getItem('portfolio-theme') || 'dark'; } catch (e) {}
+  if (saved === 'light') root.dataset.theme = 'light';
+
+  if (!toggle) return;
+
+  toggle.addEventListener('click', (event) => {
+    const next = root.dataset.theme === 'light' ? 'dark' : 'light';
+    const rect = toggle.getBoundingClientRect();
+    const ripple = document.createElement('span');
+    ripple.className = 'theme-ripple';
+
+    const x = rect.left + rect.width / 2;
+    const y = rect.top + rect.height / 2;
+    const radius = Math.hypot(
+      Math.max(x, window.innerWidth - x),
+      Math.max(y, window.innerHeight - y)
+    );
+
+    ripple.style.left = (x - radius) + 'px';
+    ripple.style.top = (y - radius) + 'px';
+    ripple.style.width = (radius * 2) + 'px';
+    ripple.style.height = (radius * 2) + 'px';
+    ripple.style.background = next === 'light' ? '#ffffff' : '#0A0A0F';
+
+    document.body.appendChild(ripple);
+    window.setTimeout(() => ripple.remove(), 750);
+
+    root.dataset.theme = next;
+    try { localStorage.setItem('portfolio-theme', next); } catch (e) {}
+  });
+}
+
+// --- 10. SCRAMBLE TEXT (headline) ---
+function initScramble() {
+  const el = document.getElementById('heroName');
+  if (!el) return;
+
+  const original = el.textContent.trim();
+  const chars = '!<>-_\\/[]{}—=+*^?#________';
+  let frame = 0;
+  let paused = false;
+
+  const step = () => {
+    if (paused) return;
+    frame++;
+    const progress = Math.min(frame / 34, 1);
+    const revealCount = Math.floor(original.length * progress);
+    let out = '';
+
+    for (let i = 0; i < original.length; i++) {
+      if (original[i] === ' ') out += ' ';
+      else if (i < revealCount) out += original[i];
+      else out += chars[Math.floor(Math.random() * chars.length)];
+    }
+
+    el.textContent = out;
+    if (progress < 1) window.requestAnimationFrame(step);
+    else el.textContent = original;
+  };
+
+  el.title = original;
+  el.addEventListener('mouseenter', () => {
+    if (paused) return;
+    paused = true;
+    el.textContent = original;
+  });
+  el.addEventListener('mouseleave', () => { paused = false; });
+
+  const cursor = document.createElement('span');
+  cursor.className = 'scramble-cursor';
+  cursor.setAttribute('aria-hidden', 'true');
+  el.parentElement.appendChild(cursor);
+
+  window.setTimeout(step, 500);
+}
+
+// --- 11. SCROLL REVEAL + WORM UNDERLINE ---
+function initScrollEffects() {
+  const reveals = document.querySelectorAll('.reveal, .section-tag, .section-subtitle, .about-image-card, .service-card, .project-card, .stat-card');
+  reveals.forEach(el => el.classList.add('reveal'));
+  if ('IntersectionObserver' in window) {
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+    reveals.forEach(el => observer.observe(el));
+  } else {
+    reveals.forEach(el => el.classList.add('visible'));
+  }
+
+  const worm = document.getElementById('navWorm');
+  const nav = document.getElementById('navLinks');
+  const links = Array.from(document.querySelectorAll('.nav-link'));
+  if (!worm || !nav || !links.length) return;
+
+  const sections = links
+    .map(link => document.querySelector(link.getAttribute('href')))
+    .filter(Boolean);
+
+  const moveWorm = () => {
+    let active = sections[0];
+    const probe = window.scrollY + window.innerHeight * 0.35;
+
+    sections.forEach(section => {
+      if (section.offsetTop <= probe) active = section;
+    });
+
+    let activeLink = links.find(link => link.getAttribute('href') === '#' + active.id) || links[0];
+    links.forEach(link => link.classList.toggle('active', link === activeLink));
+
+    if (window.innerWidth <= 1200) {
+      worm.style.opacity = '0';
+      return;
+    }
+
+    const navRect = nav.getBoundingClientRect();
+    const linkRect = activeLink.getBoundingClientRect();
+    worm.style.opacity = '1';
+    worm.style.left = (linkRect.left - navRect.left) + 'px';
+    worm.style.width = linkRect.width + 'px';
+  };
+
+  window.addEventListener('scroll', moveWorm, { passive: true });
+  window.addEventListener('resize', moveWorm);
+  moveWorm();
+}
+
 // Inicialização
 function initApp() {
   // Idioma guardado anteriormente (ou Português por defeito)
@@ -582,6 +690,10 @@ function initApp() {
   initMobileMenu();
   initContactForm();
   initProjectModalUX();
+  initLoader();
+  initTheme();
+  initScramble();
+  initScrollEffects();
 
   if (typeof lucide !== 'undefined') {
     lucide.createIcons();
