@@ -4,6 +4,29 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Portfólio | Breneslávio Valentino Emilio</title>
+  <meta name="description" content="Portfólio de Breneslávio Valentino Emilio — estudante de Ciência da Computação e desenvolvedor full-stack. Projetos, habilidades e contato.">
+  <meta name="author" content="Breneslávio Valentino Emilio">
+  <meta name="theme-color" content="#0A0A0F">
+  <meta name="robots" content="index,follow">
+  <link rel="canonical" href="https://github.com/Salamandra2/My-Portifolio">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="64x64" href="assets/favicon.png">
+  <link rel="apple-touch-icon" href="assets/favicon.png">
+  <!-- Open Graph / social preview -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_PT">
+  <meta property="og:title" content="Portfólio | Breneslávio Valentino Emilio">
+  <meta property="og:description" content="Estudante de Ciência da Computação e desenvolvedor full-stack. Veja projetos, habilidades e entre em contato.">
+  <meta property="og:url" content="https://github.com/Salamandra2/My-Portifolio">
+  <meta property="og:image" content="https://raw.githubusercontent.com/Salamandra2/My-Portifolio/main/assets/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Portfólio de Breneslávio Valentino Emilio">
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Portfólio | Breneslávio Valentino Emilio">
+  <meta name="twitter:description" content="Estudante de Ciência da Computação e desenvolvedor full-stack. Projetos, habilidades e contato.">
+  <meta name="twitter:image" content="https://raw.githubusercontent.com/Salamandra2/My-Portifolio/main/assets/og-cover.png">
   
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -14,6 +37,13 @@
   <script src="https://unpkg.com/lucide@latest"></script>
 </head>
 <body>
+  <!-- Fundo animado premium -->
+  <div class="bg-animation" aria-hidden="true">
+    <div class="bg-blob blob-1"></div>
+    <div class="bg-blob blob-2"></div>
+    <div class="bg-blob blob-3"></div>
+    <div class="bg-glow"></div>
+  </div>
   <!-- Loading skeleton -->
   <div class="page-loader" id="pageLoader" aria-hidden="true">
     <div class="loader-inner container">
@@ -93,14 +123,36 @@
           <a href="#contact" class="btn btn-gradient" style="padding: 14px 36px; border-radius:10px;" data-i18n="btn_hire">Falar Comigo</a>
           <a href="#projects" class="btn btn-outline" data-i18n="btn_projects">Ver Projetos</a>
         </div>
-        <div class="tech-stack-container reveal">
-          <div class="tech-stack-title" data-i18n="tech_stack_title">Tecnologias Principais</div>
-          <div class="tech-stack-icons">
-            <div class="tech-item"><div class="tech-box">PY</div><span>Python</span></div>
-            <div class="tech-item"><div class="tech-box">TS</div><span>TypeScript</span></div>
-            <div class="tech-item"><div class="tech-box">AWS</div><span>AWS</span></div>
-            <div class="tech-item"><div class="tech-box">FastAPI</div><span>FastAPI</span></div>
-            <div class="tech-item"><div class="tech-box">Node.js</div><span>Node.js</span></div>
+        <div class="tech-marquee reveal">
+          <div class="marquee-title" data-i18n="tech_stack_title">Tecnologias Principais</div>
+          <div class="marquee-track">
+            <span class="marquee-item">Python</span>
+            <span class="marquee-item">TypeScript</span>
+            <span class="marquee-item">JavaScript</span>
+            <span class="marquee-item">React</span>
+            <span class="marquee-item">Next.js</span>
+            <span class="marquee-item">Node.js</span>
+            <span class="marquee-item">FastAPI</span>
+            <span class="marquee-item">NestJS</span>
+            <span class="marquee-item">PostgreSQL</span>
+            <span class="marquee-item">Prisma</span>
+            <span class="marquee-item">SQLAlchemy</span>
+            <span class="marquee-item">Redis</span>
+            <span class="marquee-item">WebSocket</span>
+            <span class="marquee-item">Tailwind CSS</span>
+            <span class="marquee-item">shadcn/ui</span>
+            <span class="marquee-item">AWS</span>
+            <span class="marquee-item">Docker</span>
+            <span class="marquee-item">Git & GitHub</span>
+            <span class="marquee-item">Linux / Bash</span>
+            <span class="marquee-item">C++</span>
+            <span class="marquee-item">JWT Auth</span>
+            <span class="marquee-item">REST APIs</span>
+            <span class="marquee-item">WebUSB</span>
+            <span class="marquee-item">ES/POS</span>
+            <span class="marquee-item">Vite</span>
+            <span class="marquee-item">HTML5</span>
+            <span class="marquee-item">CSS3</span>
           </div>
         </div>
       </div>
@@ -146,9 +198,7 @@
               <div class="stat-label" data-i18n="stat_grad">Ano de Conclusão</div>
             </div>
           </div>
-          <!-- Para reativar: adicione o PDF em assets/ e descomente a linha abaixo.
-          <a href="assets/Breneslavio-Emilio-CV.pdf" class="btn btn-outline" style="padding: 12px 32px;" download data-i18n="btn_cv"><i data-lucide="download"></i> Baixar CV</a>
-          -->
+          
         </div>
         <div class="about-image-card">
           <div style="font-family:'Fira Code'; color:#6C63FF; margin-bottom:10px;">// Clean Code & Algoritmos</div>
@@ -214,66 +264,107 @@
         <div class="project-card" data-category="web backend">
           <div class="project-thumb thumb-blue">
             <div class="thumb-inner">
-              <i data-lucide="package" class="thumb-icon"></i>
-              <span class="thumb-label" data-i18n="project1_thumb">Logística & Gestão</span>
+              <i data-lucide="shopping-cart" class="thumb-icon"></i>
+              <span class="thumb-label" data-i18n="project1_thumb">POS / Vendas</span>
             </div>
             <div class="project-overlay">
               <button onclick="openProjectModal(1)" class="btn btn-gradient" data-i18n="btn_view_project">Ver Detalhes</button>
             </div>
           </div>
           <div class="project-info">
-            <h3 class="project-title" data-i18n="project1_title">Sistema de Gestão Comercial e CBM</h3>
-            <p class="project-cat" data-i18n="project1_cat">Backend & Web</p>
+            <h3 class="project-title" data-i18n="project1_title">Termil Comercial — Point of Sale System</h3>
+            <p class="project-cat" data-i18n="project1_cat">Full-Stack · FastAPI, React, SQLAlchemy, PostgreSQL</p>
           </div>
         </div>
-        <div class="project-card" data-category="backend">
+        <div class="project-card" data-category="web backend">
           <div class="project-thumb thumb-purple">
             <div class="thumb-inner">
-              <i data-lucide="cloud" class="thumb-icon"></i>
-              <span class="thumb-label" data-i18n="project2_thumb">FastAPI & AWS</span>
+              <i data-lucide="utensils-crossed" class="thumb-icon"></i>
+              <span class="thumb-label" data-i18n="project2_thumb">SaaS Multi-tenant</span>
             </div>
             <div class="project-overlay">
               <button onclick="openProjectModal(2)" class="btn btn-gradient" data-i18n="btn_view_project">Ver Detalhes</button>
             </div>
           </div>
           <div class="project-info">
-            <h3 class="project-title" data-i18n="project2_title">API REST Microsserviços AWS</h3>
-            <p class="project-cat" data-i18n="project2_cat">Cloud & Backend</p>
+            <h3 class="project-title" data-i18n="project2_title">Sales Management SaaS for Restaurants</h3>
+            <p class="project-cat" data-i18n="project2_cat">Multi-tenant · Next.js, NestJS, Prisma, PostgreSQL</p>
           </div>
         </div>
-        <div class="project-card" data-category="systems">
+        <div class="project-card" data-category="backend systems">
           <div class="project-thumb thumb-green">
             <div class="thumb-inner">
-              <i data-lucide="cpu" class="thumb-icon"></i>
-              <span class="thumb-label" data-i18n="project3_thumb">C++ Estruturas</span>
+              <i data-lucide="messages-square" class="thumb-icon"></i>
+              <span class="thumb-label" data-i18n="project3_thumb">Tempo Real</span>
             </div>
             <div class="project-overlay">
               <button onclick="openProjectModal(3)" class="btn btn-gradient" data-i18n="btn_view_project">Ver Detalhes</button>
             </div>
           </div>
           <div class="project-info">
-            <h3 class="project-title" data-i18n="project3_title">Motor de Algoritmos C++</h3>
-            <p class="project-cat" data-i18n="project3_cat">Sistemas & Computação</p>
+            <h3 class="project-title" data-i18n="project3_title">Distributed Real-Time Chat</h3>
+            <p class="project-cat" data-i18n="project3_cat">Sistemas Distribuídos · Node.js, WebSocket, Redis</p>
           </div>
         </div>
+      </div>
+      <div class="projects-more">
+        <button type="button" class="btn btn-outline" onclick="openAllProjectsModal()">
+          <span data-i18n="allproj_btn">Ver todos os projetos no GitHub</span>
+          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+        </button>
       </div>
     </div>
   </section>
 
   <div class="modal-backdrop" id="projectModal">
-    <div class="modal-content">
+    <div class="modal-content modal-content-wide">
       <button class="modal-close" type="button" aria-label="Fechar" onclick="closeProjectModal()"><i data-lucide="x"></i></button>
       <div class="modal-img-placeholder" id="modalImgPlaceholder" aria-hidden="true">
         <i data-lucide="image"></i>
       </div>
-      <h3 id="modalTitle" style="font-size: 24px; font-weight: 700; margin-bottom: 8px;">Título do Projeto</h3>
+      <p class="modal-kicker" data-i18n="proj_kicker">Projeto</p>
+      <h3 id="modalTitle" class="modal-title">Título do Projeto</h3>
+      <p id="modalSubtitle" class="modal-subtitle"></p>
       <div class="modal-tags" id="modalTags"></div>
-      
-      <div class="modal-section-title" data-i18n="modal_problem_title">Problema Resolver / O que é:</div>
-      <p class="modal-text" id="modalProblem"></p>
-      
-      <div class="modal-section-title" data-i18n="modal_solution_title">Solução Técnica:</div>
-      <p class="modal-text" id="modalSolution"></p>
+
+      <div class="modal-section">
+        <div class="modal-section-title" data-i18n="proj_about">Sobre o app</div>
+        <p class="modal-text" id="modalAbout"></p>
+      </div>
+
+      <div class="modal-section">
+        <div class="modal-section-title" data-i18n="proj_features">O que você pode fazer</div>
+        <ul class="modal-feature-list" id="modalFeatures"></ul>
+      </div>
+
+      <div class="modal-section">
+        <div class="modal-section-title" data-i18n="proj_demo">Como funciona (exemplo)</div>
+        <ol class="modal-demo-list" id="modalDemo"></ol>
+      </div>
+
+      <div class="modal-actions">
+        <a id="modalRepo" class="btn btn-outline modal-repo-link" href="#" target="_blank" rel="noopener noreferrer" style="display:none;">
+          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
+          <span data-i18n="proj_code">Ver código no GitHub</span>
+        </a>
+        <button type="button" class="btn btn-gradient" onclick="closeProjectModal(); openAllProjectsModal();" data-i18n="proj_more">Ver mais projetos</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal-backdrop" id="allProjectsModal">
+    <div class="modal-content modal-content-wide">
+      <button class="modal-close" type="button" aria-label="Fechar" onclick="closeAllProjectsModal()"><i data-lucide="x"></i></button>
+      <p class="modal-kicker" data-i18n="allproj_kicker">GitHub</p>
+      <h3 class="modal-title" data-i18n="allproj_title">Todos os meus projetos</h3>
+      <p class="modal-subtitle" data-i18n="allproj_subtitle">Uma lista completa dos projetos públicos no meu GitHub. Clique em qualquer um para ver o código e os detalhes.</p>
+      <div class="all-projects-list" id="allProjectsList"></div>
+      <div class="modal-actions">
+        <a class="btn btn-outline" href="https://github.com/Salamandra2?tab=repositories" target="_blank" rel="noopener noreferrer">
+          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
+          <span data-i18n="allproj_profile">Abrir perfil no GitHub</span>
+        </a>
+      </div>
     </div>
   </div>
   
@@ -283,10 +374,14 @@
       <h2 class="section-subtitle" data-i18n="title_contact">Entre em Contato</h2>
       <div class="contact-grid">
         <form class="contact-form" id="contactForm" novalidate>
-          <input type="text" name="name" class="form-input" placeholder="Seu Nome" data-i18n-placeholder="form_name" required>
-          <input type="email" name="email" class="form-input" placeholder="Seu E-mail" data-i18n-placeholder="form_email" required>
-          <input type="text" name="subject" class="form-input" placeholder="Assunto" data-i18n-placeholder="form_subject">
-          <textarea name="message" class="form-input" rows="5" placeholder="Sua mensagem..." data-i18n-placeholder="form_message" required></textarea>
+          <label class="sr-only" for="contactName" data-i18n="form_name">Seu Nome</label>
+          <input type="text" id="contactName" name="name" autocomplete="name" class="form-input" placeholder="Seu Nome" data-i18n-placeholder="form_name" required>
+          <label class="sr-only" for="contactEmail" data-i18n="form_email">Seu E-mail</label>
+          <input type="email" id="contactEmail" name="email" autocomplete="email" class="form-input" placeholder="Seu E-mail" data-i18n-placeholder="form_email" required>
+          <label class="sr-only" for="contactSubject" data-i18n="form_subject">Assunto</label>
+          <input type="text" id="contactSubject" name="subject" autocomplete="off" class="form-input" placeholder="Assunto" data-i18n-placeholder="form_subject">
+          <label class="sr-only" for="contactMessage" data-i18n="form_message">Sua mensagem...</label>
+          <textarea id="contactMessage" name="message" rows="5" autocomplete="off" class="form-input" placeholder="Sua mensagem..." data-i18n-placeholder="form_message" required></textarea>
           <button type="submit" class="btn btn-gradient" style="width: 100%; padding: 16px; border-radius: 10px;" data-i18n="btn_send">Enviar Mensagem</button>
           <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
         </form>
@@ -296,12 +391,21 @@
           <div class="contact-info-list">
             <div class="contact-info-item"><i data-lucide="mail"></i> <a id="contactEmailLink" href="mailto:breneslavio1@gmail.com">breneslavio1@gmail.com</a></div>
             <div class="contact-info-item"><i data-lucide="phone"></i> <a href="tel:+8617779074931">+86 177 7907 4931</a></div>
-            <div class="contact-info-item"><i data-lucide="graduation-cap"></i> <span data-i18n="contact_degree">Ciência da Computação (2024 - 2028)</span></div>
+            <div class="contact-info-item">
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg>
+              <a href="https://www.linkedin.com/in/breneslavio-emilio/" target="_blank" rel="noopener noreferrer">linkedin.com/in/breneslavio-emilio</a>
+            </div>
           </div>
           <div class="social-icons-row">
-            <a href="https://github.com/Salamandra2" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="GitHub"><i data-lucide="github"></i></a>
-            <a href="https://www.linkedin.com/in/brenesl%C3%A1vio-em%C3%ADlio-83a831264/" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="LinkedIn"><i data-lucide="linkedin"></i></a>
-            <a id="contactEmailIcon" href="mailto:breneslavio1@gmail.com" class="social-icon-btn" aria-label="E-mail"><i data-lucide="mail"></i></a>
+            <a href="https://github.com/Salamandra2" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="GitHub">
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
+            </a>
+            <a href="https://www.linkedin.com/in/breneslavio-emilio/" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="LinkedIn">
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg>
+            </a>
+            <a id="contactEmailIcon" href="mailto:breneslavio1@gmail.com" class="social-icon-btn" aria-label="E-mail">
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+            </a>
           </div>
         </div>
       </div>

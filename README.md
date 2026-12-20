@@ -8,7 +8,8 @@ O projeto apresenta:
 - Seção de apresentação (hero) e sobre mim
 - Habilidades técnicas com abas (Web, Linguagens, Ferramentas)
 - Serviços
-- Projetos com detalhes em modal
+- Projetos recentes com demonstração ao usuário final (recursos + exemplo de uso)
+- Modal “Todos os projetos” com os repositórios públicos do GitHub
 - Formulário de contato e links sociais
 
 ## ✨ Recursos
@@ -60,13 +61,16 @@ Para reativar o botão **Baixar CV**, adicione o PDF em `assets/` e descomente o
 ├── index.html   # Estrutura da página
 ├── styles.css   # Estilos e responsividade
 ├── script.js    # Traduções, interações e formulário
-└── README.md
+├── README.md
+└── assets/
+    ├── favicon.png / favicon-32.png
+    └── og-cover.png # imagem de preview para redes sociais
 ```
 
 ## 📬 Contato
 
 - Email: [breneslavio1@gmail.com](mailto:breneslavio1@gmail.com)
-- LinkedIn: [Breneslávio Emílio](https://www.linkedin.com/in/brenesl%C3%A1vio-em%C3%ADlio-83a831264/)
+- LinkedIn: [Breneslávio Emílio](https://www.linkedin.com/in/breneslavio-emilio/)
 - GitHub: [@Salamandra2](https://github.com/Salamandra2)
 
 ## 📄 Licença
